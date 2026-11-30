@@ -1,0 +1,11 @@
+<viewsettings>
+    <scheme name="hyd-emergency">
+        <opengl dither="0"/>
+        <background backgroundColor="244,243,238" showGrid="0"/>
+        <edges laneEdgeMode="0" scaleMode="0" laneShowBorders="1" widthExaggeration="1.4" minSize="1.00" showDirection="0"/>
+        <vehicles vehicleMode="0" vehicleQuality="2" vehicle_minSize="1.00" vehicle_exaggeration="2.50" vehicle_constantSize="0" showBlinker="1"/>
+        <junctions junctionMode="0" drawLinkTLIndex="0" drawLinkJunctionIndex="0" showLane2Lane="0" drawShape="1" drawCrossingsAndWalkingareas="1" junction_minSize="0.00" junction_exaggeration="1.00"/>
+        <pois poi_minSize="0.00" poi_exaggeration="1.00" poi_constantSize="0" poiName_show="0" poiType_show="1" poiType_size="42.00" poiType_color="0,0,0" poiType_bgColor="255,255,255,230" poiType_constantSize="1" poiText_show="0"/>
+        <polys poly_minSize="0.00" poly_exaggeration="1.00" poly_constantSize="0" polyName_show="0" polyType_show="0"/>
+    </scheme>
+</viewsettings>

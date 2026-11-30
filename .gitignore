@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# generated on first run from data/hitec.net.xml
+data/hitec_clean_*.net.xml
+# scratch files written during runs
+results/*.xml
+results/sumo_error.log
+shots/
